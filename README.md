@@ -12,7 +12,7 @@ ROS 2 infrastructure for the Turing Track autonomous car race (Charter A).
 Clone this repo into ~/sim_ws/src, then build with colcon:
 
     cd ~/sim_ws/src
-    git clone git@github.com:adp-sudo/turing-track-ros2.git
+    git clone git@github.com:hasanakil/turing-track-ros2.git
     cd ~/sim_ws
     colcon build --packages-select turing_drive
     source install/setup.bash
@@ -55,4 +55,11 @@ Only the selected planner should be active, and its commands must
 pass through the approved safety interface before reaching the car.
 
 Physical-car deployment requires separate hardware validation.
+
+## Team and credits
+
+This ROS 2 infrastructure for the Turing Track race (Charter A) was originally
+developed by **Aayush Deshpande** and **Fariya Azeem**, and is mirrored here
+from [`adp-sudo/turing-track-ros2`](https://github.com/adp-sudo/turing-track-ros2)
+with attribution preserved.
 
